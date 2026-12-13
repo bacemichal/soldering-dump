@@ -3,4 +3,5 @@
 
 
 0 Ω SMD resistor (R4D6) on the XCGPU thermal sensor line reading `OL` on a multimeter
+
 fix: Remove the faulty resistor and bridge its two pads using a short piece of 30 AWG wire.
