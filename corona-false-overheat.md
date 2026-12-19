@@ -9,7 +9,7 @@ fix: Remove the faulty resistor and bridge its two pads using a short piece of 3
 
 
 final: 
-<img width="1125" height="1296" alt="IMG_1234" src="https://github.com/user-attachments/assets/f5e4cb47-e66d-436d-bf04-71cf4fbd79e5" />
+<img width="240" height="320" alt="IMG_1234" src="https://github.com/user-attachments/assets/f5e4cb47-e66d-436d-bf04-71cf4fbd79e5" />
 
 
 
