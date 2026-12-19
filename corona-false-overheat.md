@@ -8,7 +8,7 @@ fix: Remove the faulty resistor and bridge its two pads using a short piece of 3
 
 
 
-
+<br><br>
 
 
 final: 
