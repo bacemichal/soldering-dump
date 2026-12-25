@@ -9,7 +9,7 @@ final:
 
 <img width="240" height="240" alt="IMG_0886 2" src="https://github.com/user-attachments/assets/b6c568aa-e634-4db0-9b27-2bfbc6867abc" />
 
-
+<br></br>
 setup:
 
 - FAT32 card, HATS to root
