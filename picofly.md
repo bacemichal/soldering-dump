@@ -14,7 +14,7 @@ setup:
 
 - FAT32 card, HATS to root
 - Hekate → Tools: back up BOOT0/1, RAW GPP, PRODINFO → copy to PC
-- Tools: partition SD for emuMMC (wipes the card, copy its contents first)
+- Tools: partition SD for emuMMC
 - emuMMC → create
 - Launch → emuMMC
 
