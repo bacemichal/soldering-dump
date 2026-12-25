@@ -4,6 +4,10 @@
 
 red + blue (tip and ring) joined through 1k to GND (sleeve)
 
+tip → sleeve: approx. 1k
+ring → sleeve: approx. 1k
+tip → ring: approx. 0
+
 
 <br></br>
 final: 
