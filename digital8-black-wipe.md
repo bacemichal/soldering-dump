@@ -2,6 +2,9 @@
 <img width="254" height="240" alt="20261223_175110" src="https://github.com/user-attachments/assets/3147e67f-3b62-4b76-ba4f-ea36dc895f79" />
 
 
+red + blue (tip and ring) joined through 1k to GND (sleeve)
+
+
 <br></br>
 final: 
 
