@@ -10,3 +10,12 @@ final:
 <img width="240" height="240" alt="IMG_0886 2" src="https://github.com/user-attachments/assets/b6c568aa-e634-4db0-9b27-2bfbc6867abc" />
 
 
+setup:
+
+- FAT32 card, HATS to root
+- Hekate → Tools: back up BOOT0/1, RAW GPP, PRODINFO → copy to PC
+- Tools: partition SD for emuMMC (wipes the card, copy its contents first)
+- emuMMC → create
+- Launch → emuMMC
+
+
